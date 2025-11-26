@@ -12,7 +12,7 @@ export default function Navbar() {
           <span className="font-heading text-xl">Insuccess</span>
         </Link>
         <nav className="space-x-6 hidden md:block">
-
+          <Link to="/about" className="text-sm">About</Link>
           <Link to="/services" className="text-sm">Services</Link>
           <Link to="/courses" className="text-sm">Courses</Link>
           <Link to="/calculator" className="text-sm">Debt Calculator</Link>

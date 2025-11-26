@@ -1,6 +1,7 @@
 import React from 'react'
 import { Routes, Route } from 'react-router-dom'
 import HomeScreen from '../screens/HomeScreen'
+import About from '../components/About'
 import ServicesScreen from '../screens/ServicesScreen'
 import CommunityScreen from '../screens/CommunityScreen'
 import CalculatorScreen from '../screens/CalculatorScreen'
@@ -16,6 +17,7 @@ export default function AppNavigator(){
     <main>
       <Routes>
         <Route path="/" element={<HomeScreen/>} />
+        <Route path="/about" element={<About/>} />
         <Route path="/services" element={<ServicesScreen/>} />
         <Route path="/community" element={<CommunityScreen/>} />
         <Route path="/calculator" element={<CalculatorScreen/>} />

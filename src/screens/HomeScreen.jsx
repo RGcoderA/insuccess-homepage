@@ -21,6 +21,8 @@ export default function HomeScreen() {
         </div>
       </section>
 
+      
+
       <section className="py-12">
         <div className="max-w-6xl mx-auto px-6">
           <h2 className="text-3xl font-heading mb-6">Services</h2>
